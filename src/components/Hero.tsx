@@ -1,7 +1,7 @@
 import React from "react";
 import { Search } from "lucide-react";
 import { Star } from "lucide-react";
-import { FilePlus } from "lucide-react";
+import { Plus } from "lucide-react";
 import { ArrowUpRight } from "lucide-react";
 import { Play } from "lucide-react";
 import { ArrowRight } from "lucide-react";
@@ -107,7 +107,7 @@ const Hero: React.FC = () => {
             className="absolute -bottom-1 -right-1 rounded-full bg-darkgreen text-white w-8 h-8 flex items-center justify-center"
             style={{ backgroundColor: DARK_GREEN }}
           >
-            <FiArrowUpRight className="h-4 w-4" />
+            <ArrowUpRight className="h-4 w-4" />
           </button>
         </div>
 
@@ -135,7 +135,7 @@ const Hero: React.FC = () => {
             className="absolute bottom-2 right-2 rounded-full bg-darkgreen text-white w-8 h-8 flex items-center justify-center"
             style={{ backgroundColor: DARK_GREEN }}
           >
-            <FiPlay className="h-4 w-4" />
+            <Play className="h-4 w-4" />
           </button>
         </div>
 
@@ -184,7 +184,7 @@ const Hero: React.FC = () => {
         <div className="flex items-center gap-2">
           <span className="text-white font-bold text-xs">98K+</span>
           <div className="relative w-6 h-6 rounded-full bg-green-600">
-            <FiPlus className="absolute top-1 left-1/2 -translate-x-1/2 text-white text-xs" />
+            <Plus className="absolute top-1 left-1/2 -translate-x-1/2 text-white text-xs" />
           </div>
         </div>
       </div>
@@ -198,7 +198,7 @@ const Hero: React.FC = () => {
           <button
             className="mt-1 px-3 py-1 bg-orange-500 text-white text-xs font-bold rounded-full hover:bg-orange-600 transition-colors"
           >
-            Explore Products <FiArrowRight className="h-3 w-3 ml-1" />
+            Explore Products <ArrowRight className="h-3 w-3 ml-1" />
           </button>
         </div>
       </div>
@@ -208,7 +208,7 @@ const Hero: React.FC = () => {
         className="absolute bottom-[clamp(20px,4vh,50px)] right-12 lg:bottom-[clamp(20px,4vh,50px)] lg:right-12"
       >
         <div className="flex items-center gap-1">
-          <FiStar className="h-4 w-4 text-orange-400" />
+          <Star className="h-4 w-4 text-orange-400" />
           <span className="text-white font-bold text-xs">4.6</span>
         </div>
       </div>
